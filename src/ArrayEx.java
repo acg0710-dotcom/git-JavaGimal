@@ -22,7 +22,7 @@ public class ArrayEx {
         int[] k = new int[]{10, 20, 30};
 
         // 다차원 배열 사용
-        int[][] xx = new int[3][2];
+        int[][] xx = new int[3][3];
         xx[0][0] = 10;
         xx[0][1] = 20;
 
@@ -31,6 +31,8 @@ public class ArrayEx {
 
         xx[2][0] = 50;
         xx[2][1] = 60;
+        xx[2][2] = 70;
+        System.out.println(xx[2][2]);
 
         //다차원 배열에 동적할당
         int[][]yy = new int[3][]; // 3줄짜리는 만들었지만 각줄에 몇칸인지는 나중에 동적할당

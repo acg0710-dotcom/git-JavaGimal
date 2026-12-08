@@ -1,21 +1,31 @@
 
 class A{
-    public A(){
-        System.out.println("A 객체화됨");
+    public void printA(){
+        System.out.println("A");
     }
 }
 class B extends A{
-    public B(){
-        super(); // <- 위에 상위클래스 생성자 호출
+    // method overriding
+    public void printA(){
+        System.out.println("B클래스 안에 있는 printA()");
+    }
+    public void printB(){
+        System.out.println("B");
     }
 }
 
 public class OOPEx2 {
     public static void main(String[] args) {
-        new B();
-     // A a = new A();
-     // B b = new B();
-     // A c = new B(); // 권장되는 코드
-     // B d = new A(); // 불가능한 코드
+        A a = new A();
+        a.printA();
+
+        B b = new B();
+        b.printB();
+        b.printA();
+
+        A c = new B(); // why do that shit?
+        c.printA();
+//        c.printB(); // <- 이거 nono
+//        B d = new A(); <- 당연히 이것도 nono
     }
 }
